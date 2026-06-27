@@ -1,0 +1,3 @@
+Dupe Scout sample notes.
+
+This file is intentionally duplicated in another folder so the scanner can find it.
